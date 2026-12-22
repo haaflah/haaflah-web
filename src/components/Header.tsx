@@ -30,6 +30,7 @@ export default function Header() {
         <div id="site-navigation" className={`site-nav${menuOpen ? ' is-open' : ''}`}>
           <a href="/#blueprint" onClick={closeMenu}>Blueprint</a>
           <a href="/#open-commerce" onClick={closeMenu}>Open Commerce</a>
+          <Link to="/business-register" onClick={closeMenu}>For businesses</Link>
           <Link to="/register" onClick={closeMenu}>Register</Link>
         </div>
 

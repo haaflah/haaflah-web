@@ -78,12 +78,20 @@ This repository contains the first public-facing Haaflah experience:
 
 - `/` - Programme overview, Open Commerce introduction, contributor journey, sprint plan, and impact targets
 - `/register` - Registration form for developers, designers, speakers, and other participants
+- `/business-register` - Application form for SMEs and businesses interested in working with Haaflah
 
 The registration form currently supports role-specific fields, including:
 
 developer level, GitHub username, optional portfolio, speaker details, and
-other contribution interests. Submission currently ends in a client-side
-confirmation state; persistence and notification delivery are not connected yet.
+other contribution interests. Both registration forms send applications using
+EmailJS and show a confirmation after a successful submission. Configure the
+EmailJS service, public key, and template IDs in the deployment environment.
+
+The business application uses a separate `VITE_EMAILJS_SME_TEMPLATE_ID` so its
+notification template can stay focused on SME details. Copy
+[`emailjs-template.html`](./emailjs-template.html) into that EmailJS template
+and set its recipient before accepting applications. The contributor form
+continues to use `VITE_EMAILJS_TEMPLATE_ID`.
 
 ## Getting Started
 

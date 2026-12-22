@@ -672,6 +672,185 @@ code {
   gap: 0.5rem;
 }
 
+.business-register-page {
+  background: var(--background);
+}
+
+.business-register-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 82% 55%, oklch(0.34 0.1 52 / 0.32), transparent 28%),
+    linear-gradient(128deg, oklch(0.16 0.025 56), oklch(0.1 0.01 48) 68%);
+}
+
+.business-register-hero-inner {
+  position: relative;
+  z-index: 1;
+  width: min(100% - 2.5rem, 76rem);
+  margin: 0 auto;
+  padding: 2rem 0 5.5rem;
+}
+
+.business-register-hero .register-back-link,
+.business-register-intro h1 {
+  color: oklch(0.97 0.018 90);
+}
+
+.business-register-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(19rem, 0.85fr);
+  align-items: center;
+  gap: clamp(3rem, 8vw, 8rem);
+  padding-top: clamp(4rem, 9vw, 8rem);
+}
+
+.business-register-intro {
+  max-width: 46rem;
+}
+
+.business-register-intro .register-kicker,
+.business-register-process-label {
+  color: oklch(0.82 0.1 75);
+}
+
+.business-register-intro h1 {
+  max-width: 11ch;
+  margin: 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(3.2rem, 6vw, 6.2rem);
+  font-weight: 500;
+  letter-spacing: -0.055em;
+  line-height: 0.94;
+}
+
+.business-register-intro > p:last-child {
+  max-width: 34rem;
+  margin: 1.8rem 0 0;
+  color: oklch(0.78 0.025 90);
+  font-size: clamp(1.15rem, 1.6vw, 1.4rem);
+  line-height: 1.4;
+}
+
+.business-register-process {
+  padding: 1.5rem;
+  border: 1px solid oklch(0.72 0.12 85 / 0.25);
+  background: oklch(0.19 0.025 54 / 0.55);
+}
+
+.business-register-process-label {
+  margin: 0 0 1.25rem;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.business-register-process ol {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.business-register-process li {
+  display: grid;
+  grid-template-columns: 2rem 1fr;
+  gap: 0.8rem;
+  padding-top: 1rem;
+  border-top: 1px solid oklch(0.82 0.025 90 / 0.18);
+}
+
+.business-register-process li > span {
+  color: var(--primary);
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 0.82rem;
+}
+
+.business-register-process li div {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.business-register-process strong {
+  color: oklch(0.97 0.018 90);
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.business-register-process small {
+  color: oklch(0.78 0.025 90);
+  font-size: 0.92rem;
+  line-height: 1.3;
+}
+
+.business-register-form-section {
+  width: min(100% - 2.5rem, 58rem);
+  margin: 0 auto;
+  padding: clamp(3rem, 7vw, 6rem) 0;
+}
+
+.business-register-form-section .register-form-heading h2 {
+  max-width: 17ch;
+}
+
+.business-register-form-section .register-section-rule {
+  margin-top: 2.4rem;
+}
+
+.business-register-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-top: 2rem;
+  color: var(--muted-foreground);
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+
+.business-register-consent input {
+  width: 1rem;
+  height: 1rem;
+  flex: 0 0 auto;
+  margin: 0.15rem 0 0;
+  accent-color: var(--primary);
+}
+
+.business-register-consent b {
+  color: var(--primary);
+}
+
+.business-register-note {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: 2.5rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted-foreground);
+  font-size: 0.95rem;
+}
+
+.business-register-note > svg {
+  flex: 0 0 auto;
+  color: var(--secondary);
+}
+
+.business-register-note p {
+  margin: 0;
+}
+
+.business-register-note a {
+  color: var(--secondary);
+}
+
+.business-register-success {
+  min-height: calc(100vh - 4.75rem);
+}
+
 @media (max-width: 900px) {
   .register-page {
     display: block;
@@ -707,6 +886,15 @@ code {
   .register-form-section {
     max-width: 48rem;
   }
+
+  .business-register-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .business-register-process {
+    max-width: 35rem;
+  }
 }
 
 @media (max-width: 580px) {
@@ -735,6 +923,19 @@ code {
 
   .register-submit {
     justify-content: center;
+  }
+
+  .business-register-hero-inner,
+  .business-register-form-section {
+    width: min(100% - 2rem, 58rem);
+  }
+
+  .business-register-hero-inner {
+    padding-bottom: 3.5rem;
+  }
+
+  .business-register-hero-grid {
+    padding-top: 3.5rem;
   }
 }
 

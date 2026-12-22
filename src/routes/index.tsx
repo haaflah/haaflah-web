@@ -251,11 +251,11 @@ function HomePage() {
       <section className="home-cta home-reveal-on-scroll">
         <div className="home-wrap home-cta-inner">
           <div>
-            <p className="home-eyebrow"><HeartHandshake size={15} /> Make room for your work</p>
-            <h2>Bring your curiosity.<br /><i>Leave with a launch.</i></h2>
+            <p className="home-eyebrow"><HeartHandshake size={15} /> For small and growing businesses</p>
+            <h2>Bring your challenge.<br /><i>Let’s build what helps.</i></h2>
           </div>
-          <Link to="/register" className="home-primary-action">
-            Register for Haaflah <ArrowRight size={17} />
+          <Link to="/business-register" className="home-primary-action">
+            Register your business <ArrowRight size={17} />
           </Link>
         </div>
       </section>

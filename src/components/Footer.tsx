@@ -12,6 +12,7 @@ export default function Footer() {
         <div className="site-footer-links">
           <a href="/#blueprint">Blueprint</a>
           <a href="/#open-commerce">Open Commerce</a>
+          <a href="/business-register">For businesses</a>
           <a href="/register">Register</a>
         </div>
         <a
