@@ -1,6 +1,6 @@
 # Haaflah 2026
 
-Haaflah is a Hacktoberfest 2026 programme built around one idea:
+Haaflah is a Hacktoberfest 2026 programme built around one idea
 
 > Build for real businesses. Train real developers. Create open source.
 
