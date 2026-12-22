@@ -6,7 +6,7 @@ Haaflah is a Hacktoberfest 2026 programme built around one idea
 
 The programme is designed to move contributors from first application to
 production deployment through community, learning, cross-functional squads,
-mentor reviews, and real SME feedback.
+mentor reviews, and real SME feedback..
 
 ## What We Are Building
 
