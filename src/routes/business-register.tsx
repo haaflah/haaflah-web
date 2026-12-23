@@ -84,30 +84,28 @@ function BusinessRegisterPage() {
           <Link to="/" className="register-back-link">
             <span aria-hidden="true">←</span> Haaflah
           </Link>
-
           <div className="business-register-hero-grid">
             <div className="business-register-intro">
-              <h1>Your next business breakthrough starts with a conversation.</h1>
+              <h1>Empowering businesses through technology.</h1>
               <p>
-                Share what is slowing your business down. We pair real needs
-                with Haaflah teams building useful, open-source software.
+                We're helping businesses grow with e-commerce software designed to simplify operations, streamline sales, and strengthen their digital presence.
               </p>
             </div>
 
             <aside className="business-register-process" aria-label="What happens next">
-              <p className="business-register-process-label">A practical path forward</p>
+              <p className="business-register-process-label">Your path to business empowerment</p>
               <ol>
                 <li>
                   <span>01</span>
-                  <div><strong>Tell us about your business</strong><small>Share your goals and biggest bottleneck.</small></div>
+                  <div><strong>Submit your application</strong><small>Tell us about your business and provide the information we need to understand your needs.</small></div>
                 </li>
                 <li>
                   <span>02</span>
-                  <div><strong>Explore the challenge together</strong><small>We’ll follow up to learn what would help.</small></div>
+                  <div><strong>Application review</strong><small>Our team will review your application and assess how your business can benefit from the programme.</small></div>
                 </li>
                 <li>
                   <span>03</span>
-                  <div><strong>Find a fit for the programme</strong><small>We’ll discuss a useful, achievable next step.</small></div>
+                  <div><strong>Get onboarded</strong><small>Selected businesses will proceed to onboarding and get access to e-commerce software to support their business operations</small></div>
                 </li>
               </ol>
             </aside>
