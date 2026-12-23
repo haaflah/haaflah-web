@@ -57,17 +57,12 @@ function BusinessRegisterPage() {
           <p className="register-kicker">Application received!</p>
           <h1>You’re one step closer to growing your business.</h1>
           <p className="register-success-copy">
-            Thank you for applying to the Haaflah Business Empowerment Programme.
-            We’ve successfully received your application. As we review submissions,
-            join the official Haaflah Business WhatsApp Group to receive application
-            updates, follow-up information, important announcements, and details
-            about the next steps.
             Joining the group helps you stay informed throughout the process.
           </p>
-          <div className="register-success-actions">
+          <div className="register-success-actions ">
             <a
               href="https://chat.whatsapp.com/GG6ctmvnikd4bu5E4yQiiy?s=cl&p=a&iam=2"
-              className="register-secondary-action"
+              className="register-secondary-action bg-green-600 text-white hover:bg-green-700 p-3 rounded-md flex items-center gap-2 "
               target="_blank"
               rel="noopener noreferrer"
             >
