@@ -87,9 +87,6 @@ function BusinessRegisterPage() {
 
           <div className="business-register-hero-grid">
             <div className="business-register-intro">
-              <p className="register-kicker">
-                <HeartHandshake size={15} /> Built with businesses
-              </p>
               <h1>Your next business breakthrough starts with a conversation.</h1>
               <p>
                 Share what is slowing your business down. We pair real needs
@@ -235,10 +232,6 @@ function BusinessRegisterPage() {
           </label>
 
           <div className="register-form-footer">
-            <p>
-              Applying is a first conversation, not a commitment to take part
-              in a project.
-            </p>
             <button type="submit" className="register-submit" disabled={isSubmitting}>
               {isSubmitting ? 'Sending application...' : 'Send business application'}
               {!isSubmitting && <ArrowRight size={17} />}
