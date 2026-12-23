@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link, createFileRoute } from '@tanstack/react-router'
 import emailjs from '@emailjs/browser'
-import { ArrowRight, Check, ChevronDown, HeartHandshake, Store } from 'lucide-react'
+import { ArrowRight, Check, ChevronDown, HeartHandshake, MessageCircle, Store } from 'lucide-react'
 
 export const Route = createFileRoute('/business-register')({
   head: () => ({
@@ -54,18 +54,27 @@ function BusinessRegisterPage() {
           <div className="register-success-mark">
             <Check size={28} strokeWidth={2.5} />
           </div>
-          <p className="register-kicker">Application received</p>
-          <h1>Let’s find the right problem to solve.</h1>
+          <p className="register-kicker">Application received!</p>
+          <h1>You’re one step closer to growing your business.</h1>
           <p className="register-success-copy">
-            Thanks for telling us about your business. The Haaflah team will
-            review your application and reach out using the contact details you provided.
+            Thank you for applying to the Haaflah Business Empowerment Programme.
+            We’ve successfully received your application. As we review submissions,
+            join the official Haaflah Business WhatsApp Group to receive application
+            updates, follow-up information, important announcements, and details
+            about the next steps.
+            Joining the group helps you stay informed throughout the process.
           </p>
           <div className="register-success-actions">
+            <a
+              href="https://chat.whatsapp.com/GG6ctmvnikd4bu5E4yQiiy?s=cl&p=a&iam=2"
+              className="register-secondary-action"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <MessageCircle size={16} /> Join the WhatsApp Group
+            </a>
             <Link to="/" className="register-secondary-action">
               Back to Haaflah <ArrowRight size={16} />
-            </Link>
-            <Link to="/register" className="register-secondary-action">
-              Join as a builder
             </Link>
           </div>
         </section>
